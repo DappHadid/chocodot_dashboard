@@ -39,6 +39,7 @@ export function SimulationProvider({ children }) {
 //3
 //4
 //5
+//dsdsdsad
           // Fix bug from database where merged Excel cells resulted in level 0 for Assembly items
           let lastLevel = 0;
           const fixedBomData = result.map((item, idx) => {
